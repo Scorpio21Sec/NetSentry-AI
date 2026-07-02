@@ -396,7 +396,7 @@ Want to add new features? Here's where to extend:
 To add a new feature:
 
 1. Identify the appropriate module
-2. Add method to corresponding class
+2. Add a method to the corresponding class
 3. Update docstrings and examples
 4. Test with `python demo.py`
 5. Document in README.md
